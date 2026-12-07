@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Competition data (large; not meant for a public/private repo, and
+# X_train.parquet alone exceeds GitHub's 100MB file limit)
+Data/
+submission/data/
+
+# CrunchDAO local CLI state -- submission/.crunchdao/token is a live API
+# credential, never commit it
+submission/.crunchdao/
+
+# Generated/intermediate outputs -- large, reproducible from source + Data/.
+# submission/resources/ holds the one canonical copy of final trained
+# weights actually needed to reproduce a submission; everything below is
+# exploratory/intermediate and not worth version-controlling.
+artifacts/
+catboost_info/
+*/cache/
+
+# Claude Code local/personal settings (per-machine, not shared)
+.claude/settings.local.json

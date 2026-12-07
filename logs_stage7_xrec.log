@@ -1,0 +1,42 @@
+fit 7200 / holdout 800 / val 2000 series
+epoch 0: loss 0.6559  holdout 0.5802  val 0.5662  (32s)
+epoch 1: loss 0.6468  holdout 0.4330  val 0.4807  (68s)
+epoch 2: loss 0.6392  holdout 0.5904  val 0.5552  (139s)
+epoch 3: loss 0.6241  holdout 0.4788  val 0.4838  (55362s)
+epoch 4: loss 0.5984  holdout 0.5554  val 0.5244  (55454s)
+epoch 5: loss 0.5603  holdout 0.5613  val 0.5415  (55520s)
+epoch 6: loss 0.5102  holdout 0.5336  val 0.5161  (55588s)
+epoch 7: loss 0.4689  holdout 0.5297  val 0.5290  (55673s)
+epoch 8: loss 0.4244  holdout 0.5130  val 0.5381  (55753s)
+epoch 9: loss 0.3889  holdout 0.5000  val 0.4999  (55806s)
+epoch 10: loss 0.3601  holdout 0.5566  val 0.5385  (55862s)
+epoch 11: loss 0.3388  holdout 0.5510  val 0.5333  (55920s)
+epoch 12: loss 0.3255  holdout 0.5491  val 0.5375  (55991s)
+epoch 13: loss 0.3134  holdout 0.4990  val 0.4882  (56049s)
+epoch 14: loss 0.3128  holdout 0.4736  val 0.5015  (56111s)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/sanadshaban/local_dev/ADIA_Structural_Break/stage7/cross_recurrence.py", line 380, in <module>
+    {"prep": prep, "selftest": selftest, "train": train, "eval": evaluate}[sys.argv[1]]()
+  File "/home/sanadshaban/local_dev/ADIA_Structural_Break/stage7/cross_recurrence.py", line 261, in train
+    (CACHE / "xrec_train_log.json").write_text(json.dumps(log, indent=2))
+                                               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 202, in encode
+    chunks = list(chunks)
+             ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 430, in _iterencode
+    yield from _iterencode_list(o, _current_indent_level)
+  File "/usr/lib/python3.12/json/encoder.py", line 326, in _iterencode_list
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 406, in _iterencode_dict
+    yield from chunks
+  File "/usr/lib/python3.12/json/encoder.py", line 439, in _iterencode
+    o = _default(o)
+        ^^^^^^^^^^^
+  File "/usr/lib/python3.12/json/encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type float32 is not JSON serializable

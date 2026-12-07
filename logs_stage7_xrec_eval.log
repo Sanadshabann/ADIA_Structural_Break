@@ -1,0 +1,61 @@
+/home/sanadshaban/local_dev/ADIA_Structural_Break/stage7/cross_recurrence.py:270: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(CACHE / "xrec_best.pt"))
+standalone 0.5552  base 0.6316  corr {'stage6_S1': 0.4470269262075736, 'S2': 0.4228661297205522, 'ens_0.6316': 0.4507262962535524}
+a=0.05 TS-AUC 0.6327 (+0.0011)  fix 0.01339 break 0.01229 net +0.00110 eff 0.521
+a=0.10 TS-AUC 0.6333 (+0.0017)  fix 0.02645 break 0.02475 net +0.00170 eff 0.517
+a=0.20 TS-AUC 0.6324 (+0.0009)  fix 0.05044 break 0.04959 net +0.00085 eff 0.504
+Part J (a=0.10): {"stage6_improved": {"fix_rate": 0.023226456840003427, "break_rate": 0.025278692066343023, "net": -0.002052235226339596, "eff": 0.47884518167027956}, "stage6_not_improved": {"fix_rate": 0.02998783461599196, "break_rate": 0.02417119455948968, "net": 0.005816640056502277, "eff": 0.5536996336996337}}
+
+== AUC by break age ==
+               age_0-4  age_5-8  age_9-16  age_17-32  age_33-64  age_65-128  age_129+
+old_0.6260      0.5282   0.5428    0.5459     0.5550     0.5831      0.6213    0.6675
+stage6_S1       0.5238   0.5350    0.5380     0.5504     0.5837      0.6257    0.6785
+S2              0.5237   0.5330    0.5345     0.5419     0.5542      0.5712    0.6049
+ens_0.6316      0.5252   0.5366    0.5386     0.5507     0.5833      0.6249    0.6791
+recurrenceCNN   0.5189   0.5310    0.5351     0.5424     0.5723      0.5821    0.5456
+
+== TS-AUC by rel time / false alarms ==
+               rel_0-15  rel_16-63  rel_64-255  rel_256+  fa_nobreak  fa_prebreak
+old_0.6260       0.5788     0.5118      0.6007    0.6520      0.3679       0.4210
+stage6_S1        0.5823     0.5378      0.5981    0.6605      0.3676       0.4053
+S2               0.4844     0.4958      0.5691    0.5937      0.4145       0.4623
+ens_0.6316       0.5804     0.5322      0.5988    0.6609      0.3664       0.4073
+recurrenceCNN    0.4715     0.5361      0.5751    0.5453      0.4487       0.4477
+
+== pairwise by age, a=0.05 ==
+            fix_rate  break_rate      net  corrective_eff
+all          0.01339     0.01229  0.00110         0.52140
+age_0-4      0.02288     0.01955  0.00333         0.53921
+age_5-8      0.02303     0.01926  0.00377         0.54454
+age_9-16     0.02257     0.01923  0.00334         0.53991
+age_17-32    0.02114     0.01777  0.00337         0.54330
+age_33-64    0.01876     0.01508  0.00368         0.55438
+age_65-128   0.01412     0.01242  0.00169         0.53193
+age_129+     0.00858     0.00926 -0.00068         0.48101
+negative side: {"neg_nobreak": {"fix_rate": 0.012499865956343064, "break_rate": 0.011680834562710015, "net": 0.0008190313936330484, "eff": 0.5169356423935629}, "neg_prebreak": {"fix_rate": 0.015237951565844782, "break_rate": 0.013557983772880306, "net": 0.001679967792964477, "eff": 0.5291702244293006}}
+
+== pairwise by age, a=0.1 ==
+            fix_rate  break_rate      net  corrective_eff
+all          0.02645     0.02475  0.00170         0.51661
+age_0-4      0.04507     0.03870  0.00636         0.53798
+age_5-8      0.04483     0.03842  0.00642         0.53853
+age_9-16     0.04375     0.03795  0.00579         0.53545
+age_17-32    0.04044     0.03482  0.00562         0.53734
+age_33-64    0.03639     0.02999  0.00640         0.54817
+age_65-128   0.02778     0.02465  0.00313         0.52988
+age_129+     0.01751     0.01919 -0.00168         0.47711
+negative side: {"neg_nobreak": {"fix_rate": 0.024725810257271545, "break_rate": 0.023670148034584754, "net": 0.0010556622226867937, "eff": 0.5109065122372464}, "neg_prebreak": {"fix_rate": 0.030032166267480762, "break_rate": 0.026991406364715222, "net": 0.003040759902765539, "eff": 0.5266623061516905}}
+
+== pairwise by age, a=0.2 ==
+            fix_rate  break_rate      net  corrective_eff
+all          0.05044     0.04959  0.00085         0.50426
+age_0-4      0.08291     0.07428  0.00863         0.52745
+age_5-8      0.08207     0.07481  0.00726         0.52314
+age_9-16     0.07996     0.07277  0.00719         0.52353
+age_17-32    0.07297     0.06589  0.00708         0.52550
+age_33-64    0.06678     0.05772  0.00906         0.53638
+age_65-128   0.05286     0.04860  0.00426         0.52099
+age_129+     0.03544     0.04062 -0.00518         0.46595
+negative side: {"neg_nobreak": {"fix_rate": 0.047404875022114226, "break_rate": 0.047974933710354196, "net": -0.0005700586882399673, "eff": 0.4970116385437565}, "neg_prebreak": {"fix_rate": 0.056732976898386814, "break_rate": 0.05293016495017926, "net": 0.0038028119482075456, "eff": 0.5173386056796496}}
+
+no-break step volatility: {'cnn': 0.011914322152733803, 'base': 0.004896067505383798}

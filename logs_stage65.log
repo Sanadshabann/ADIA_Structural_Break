@@ -1,0 +1,127 @@
+  500/10000 series  5s  (proj 93s)
+  1000/10000 series  9s  (proj 94s)
+  1500/10000 series  14s  (proj 95s)
+  2000/10000 series  19s  (proj 94s)
+  2500/10000 series  23s  (proj 94s)
+  3000/10000 series  28s  (proj 95s)
+  3500/10000 series  33s  (proj 94s)
+  4000/10000 series  37s  (proj 94s)
+  4500/10000 series  42s  (proj 93s)
+  5000/10000 series  47s  (proj 93s)
+  5500/10000 series  52s  (proj 95s)
+  6000/10000 series  59s  (proj 98s)
+  6500/10000 series  65s  (proj 100s)
+  7000/10000 series  11795s  (proj 16850s)
+  7500/10000 series  11800s  (proj 15734s)
+  8000/10000 series  59905s  (proj 74882s)
+  8500/10000 series  59913s  (proj 70486s)
+  9000/10000 series  59919s  (proj 66577s)
+  9500/10000 series  59926s  (proj 63079s)
+  10000/10000 series  59936s  (proj 59936s)
+[safety check: short] shape=(5036517, 42)  finite=1.000  nonzero=1.000  constant_cols=0/42
+short: (5036517, 42) -> orthogonal/cache/short.parquet
+[     9s] 87 cols (48 orthogonal: ssa); train (4019038, 87), val (1017479, 87)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [09:49:09] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [09:49:09] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+[   163s] xgb            0.6211 -> 0.6242
+[   310s] CatBoost-deep  0.6219 -> 0.6249
+[   409s] ExtraTrees     0.5863 -> 0.5924
+[   709s] RandomForest   0.6192 -> 0.6202
+[   712s] OLD ensemble (old weights, a=0.9): 0.6260
+[   714s] NEW learners @ old weights, a=0.8: 0.6276
+[   716s] NEW learners @ old weights, a=0.85: 0.6281
+[   718s] NEW learners @ old weights, a=0.9: 0.6282
+[   720s] NEW learners @ old weights, a=0.95: 0.6279
+[   722s] NEW learners @ old weights, a=1.0: 0.6274
+[    18s] 99 cols (60 orthogonal: rocket); train (4019038, 99), val (1017479, 99)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [10:01:18] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [10:01:18] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+[    85s] xgb            0.6211 -> 0.6239
+[   256s] CatBoost-deep  0.6219 -> 0.6212
+[   338s] ExtraTrees     0.5863 -> 0.6013
+[   611s] RandomForest   0.6192 -> 0.6183
+[   614s] OLD ensemble (old weights, a=0.9): 0.6260
+[   616s] NEW learners @ old weights, a=0.8: 0.6251
+[   618s] NEW learners @ old weights, a=0.85: 0.6260
+[   620s] NEW learners @ old weights, a=0.9: 0.6265
+[   622s] NEW learners @ old weights, a=0.95: 0.6267
+[   624s] NEW learners @ old weights, a=1.0: 0.6265
+[    14s] 69 cols (30 orthogonal: cplx); train (4019038, 69), val (1017479, 69)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [10:11:35] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [10:11:35] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+[    60s] xgb            0.6211 -> 0.6228
+[   179s] CatBoost-deep  0.6219 -> 0.6204
+[   251s] ExtraTrees     0.5863 -> 0.5814
+[   482s] RandomForest   0.6192 -> 0.6191
+[   485s] OLD ensemble (old weights, a=0.9): 0.6260
+[   487s] NEW learners @ old weights, a=0.8: 0.6244
+[   489s] NEW learners @ old weights, a=0.85: 0.6250
+[   491s] NEW learners @ old weights, a=0.9: 0.6253
+[   493s] NEW learners @ old weights, a=0.95: 0.6252
+[   495s] NEW learners @ old weights, a=1.0: 0.6248
+[    41s] 147 cols (108 orthogonal: ssa+rocket); train (4019038, 147), val (1017479, 147)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [10:20:26] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [10:20:26] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+[   125s] xgb            0.6211 -> 0.6253
+[   213s] CatBoost-deep  0.6219 -> 0.6271
+[   319s] ExtraTrees     0.5863 -> 0.6060
+[   754s] RandomForest   0.6192 -> 0.6224
+[   758s] OLD ensemble (old weights, a=0.9): 0.6260
+[   760s] NEW learners @ old weights, a=0.8: 0.6289
+[   762s] NEW learners @ old weights, a=0.85: 0.6297
+[   764s] NEW learners @ old weights, a=0.9: 0.6301
+[   766s] NEW learners @ old weights, a=0.95: 0.6303
+[   768s] NEW learners @ old weights, a=1.0: 0.6301
+[255146s] 117 cols (78 orthogonal: ssa+cplx); train (4019038, 117), val (1017479, 117)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [09:25:15] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [09:25:15] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+[255324s] xgb            0.6211 -> 0.6252
+[255454s] CatBoost-deep  0.6219 -> 0.6255
+[255549s] ExtraTrees     0.5863 -> 0.5926
+[255807s] RandomForest   0.6192 -> 0.6181
+[255808s] OLD ensemble (old weights, a=0.9): 0.6260
+[255809s] NEW learners @ old weights, a=0.8: 0.6277
+[255810s] NEW learners @ old weights, a=0.85: 0.6282
+[255812s] NEW learners @ old weights, a=0.9: 0.6284
+[255813s] NEW learners @ old weights, a=0.95: 0.6283
+[255814s] NEW learners @ old weights, a=1.0: 0.6278
+[    30s] 129 cols (90 orthogonal: rocket+cplx); train (4019038, 129), val (1017479, 129)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [09:36:32] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [09:36:32] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+[   111s] xgb            0.6211 -> 0.6257
+[   203s] CatBoost-deep  0.6219 -> 0.6198
+[   292s] ExtraTrees     0.5863 -> 0.6014
+[   592s] RandomForest   0.6192 -> 0.6185
+[   595s] OLD ensemble (old weights, a=0.9): 0.6260
+[   596s] NEW learners @ old weights, a=0.8: 0.6251
+[   597s] NEW learners @ old weights, a=0.85: 0.6259
+[   599s] NEW learners @ old weights, a=0.9: 0.6263
+[   600s] NEW learners @ old weights, a=0.95: 0.6263
+[   601s] NEW learners @ old weights, a=1.0: 0.6260
+[    61s] 219 cols (180 orthogonal: ssa+rocket+cplx+short); train (4019038, 219), val (1017479, 219)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [09:47:07] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [09:47:07] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+[   190s] xgb            0.6211 -> 0.6281
+[   333s] CatBoost-deep  0.6219 -> 0.6251
+[   474s] ExtraTrees     0.5863 -> 0.6031
+[   921s] RandomForest   0.6192 -> 0.6207
+[   923s] OLD ensemble (old weights, a=0.9): 0.6260
+[   924s] NEW learners @ old weights, a=0.8: 0.6287
+[   925s] NEW learners @ old weights, a=0.85: 0.6294
+[   927s] NEW learners @ old weights, a=0.9: 0.6299
+[   928s] NEW learners @ old weights, a=0.95: 0.6300
+[   929s] NEW learners @ old weights, a=1.0: 0.6298

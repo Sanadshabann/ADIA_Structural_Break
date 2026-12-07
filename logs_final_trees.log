@@ -1,0 +1,8 @@
+[   13s] 177 cols; train (4019038, 177)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [07:59:47] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [07:59:47] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+[   70s] xgb val 0.6269  max|diff| vs saved 0.00e+00
+[  193s] cat val 0.6274  max|diff| vs saved 0.00e+00
+08:02:51 GUARD KILLED train_final_trees at 1.4G

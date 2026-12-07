@@ -1,0 +1,28 @@
+[zs_pretrained    12s] 241 cols (+64 embedding); train (4019038, 241)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [11:39:30] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [11:39:30] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+[zs_pretrained    83s] xgb 0.6269 -> 0.6296
+[zs_pretrained   217s] cat 0.6274 -> 0.6295
+[zs_pretrained   318s] ET  0.6056 -> 0.6136
+[zs_pretrained   319s] ENSEMBLE 0.6316-config: 0.6316 -> 0.6321 (+0.0005)  net +0.00055 eff 0.502
+[ft_pretrained    13s] 241 cols (+64 embedding); train (4019038, 241)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [11:44:58] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [11:44:58] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+[ft_pretrained   124s] xgb 0.6269 -> 0.6184
+[ft_pretrained   256s] cat 0.6274 -> 0.6161
+[ft_pretrained   359s] ET  0.6056 -> 0.6184
+[ft_pretrained   359s] ENSEMBLE 0.6316-config: 0.6316 -> 0.6215 (-0.0101)  net -0.01005 eff 0.480
+[zs_s2000    12s] 241 cols (+64 embedding); train (4019038, 241)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [11:50:54] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [11:50:54] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+[zs_s2000    97s] xgb 0.6269 -> 0.6312
+[zs_s2000   226s] cat 0.6274 -> 0.6285
+[zs_s2000   338s] ET  0.6056 -> 0.6103
+[zs_s2000   339s] ENSEMBLE 0.6316-config: 0.6316 -> 0.6317 (+0.0001)  net +0.00013 eff 0.501
+STAGE8D DONE

@@ -1,0 +1,13 @@
+[ft_pretrained_seed1] zero-shot holdout 0.6106 bce 0.6471
+[ft_pretrained_seed1] epoch 0: loss 0.6622 holdout 0.6046 holdout_bce 0.5796 enc_drift 0.0361 (51s)
+[ft_pretrained_seed1] epoch 1: loss 0.6355 holdout 0.6082 holdout_bce 0.6101 enc_drift 0.0762 (95s)
+[ft_pretrained_seed1] epoch 2: loss 0.6252 holdout 0.6075 holdout_bce 0.5749 enc_drift 0.1153 (140s)
+[ft_pretrained_seed1] epoch 3: loss 0.6085 holdout 0.6101 holdout_bce 0.5697 enc_drift 0.1467 (184s)
+[ft_pretrained_seed1] epoch 4: loss 0.5917 holdout 0.6109 holdout_bce 0.5800 enc_drift 0.1600 (228s)
+[ft_pretrained_seed1] epoch 5: loss 0.5809 holdout 0.6011 holdout_bce 0.6135 enc_drift 0.1619 (273s)
+[ft_pretrained_seed1] best epoch 4 holdout 0.6109
+[ft_pretrained_seed1] val TS-AUC standalone 0.5923 -> artifacts/stage8/ft_pretrained_seed1.parquet
+[zs_s2000] embeddings (5036517, 64) -> artifacts/stage8/emb_zs_s2000.parquet
+[zs_pretrained] embeddings (5036517, 64) -> artifacts/stage8/emb_zs_pretrained.parquet
+[ft_pretrained] embeddings (5036517, 64) -> artifacts/stage8/emb_ft_pretrained.parquet
+STAGE8C DONE

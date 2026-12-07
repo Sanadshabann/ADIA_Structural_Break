@@ -1,0 +1,10 @@
+torch==2.5.1
+xgboost==3.4.1
+catboost==1.2.10
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+threadpoolctl
+pyarrow

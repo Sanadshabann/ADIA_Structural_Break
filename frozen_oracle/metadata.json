@@ -1,0 +1,135 @@
+{
+  "frozen_TS_AUC": {
+    "s1_alone": 0.6211,
+    "ensemble": 0.6225
+  },
+  "seed": 0,
+  "ensemble_alpha": 0.8,
+  "feature_cols": [
+    "loc_z_mean_exp",
+    "scale_z_var_exp",
+    "loc_roll_mean_8",
+    "loc_roll_mean_32",
+    "loc_roll_mean_128",
+    "scale_roll_var_8",
+    "scale_roll_var_32",
+    "scale_roll_var_128",
+    "dist_meandisp_32",
+    "dist_maxdisp_32",
+    "dist_meandisp_128",
+    "dist_maxdisp_128",
+    "dep_acf1_drift_32",
+    "dep_acf2_drift_32",
+    "dep_acf3_drift_32",
+    "dep_acf1_drift_128",
+    "dep_acf2_drift_128",
+    "dep_acf3_drift_128",
+    "dep_diffstd_ratio_32",
+    "dep_diffstd_ratio_128",
+    "seq_cusum_max",
+    "seq_cusum_norm",
+    "resid_roll_mean",
+    "resid_roll_var",
+    "resid_cusum",
+    "tail_diff_2sigma",
+    "tail_diff_3sigma",
+    "bocpd_score",
+    "rel_t",
+    "log_rel_t",
+    "whiten_cusum",
+    "whiten_tail_diff_2sigma",
+    "whiten_tail_diff_3sigma",
+    "whiten_roll_mean_32",
+    "whiten_roll_mean_128",
+    "whiten_roll_var_32",
+    "whiten_roll_var_128",
+    "scale_ratio",
+    "scale_log_diff"
+  ],
+  "s1_families": {
+    "location_basic": [
+      "loc_z_mean_exp"
+    ],
+    "scale_basic": [
+      "scale_z_var_exp"
+    ],
+    "location_multiscale": [
+      "loc_roll_mean_8",
+      "loc_roll_mean_32",
+      "loc_roll_mean_128"
+    ],
+    "scale_multiscale": [
+      "scale_roll_var_8",
+      "scale_roll_var_32",
+      "scale_roll_var_128"
+    ],
+    "distribution": [
+      "dist_meandisp_32",
+      "dist_maxdisp_32",
+      "dist_meandisp_128",
+      "dist_maxdisp_128"
+    ],
+    "dependence": [
+      "dep_acf1_drift_32",
+      "dep_acf2_drift_32",
+      "dep_acf3_drift_32",
+      "dep_acf1_drift_128",
+      "dep_acf2_drift_128",
+      "dep_acf3_drift_128",
+      "dep_diffstd_ratio_32",
+      "dep_diffstd_ratio_128"
+    ],
+    "sequential": [
+      "seq_cusum_max",
+      "seq_cusum_norm"
+    ],
+    "residual": [
+      "resid_roll_mean",
+      "resid_roll_var",
+      "resid_cusum"
+    ],
+    "tail_mass": [
+      "tail_diff_2sigma",
+      "tail_diff_3sigma"
+    ]
+  },
+  "whitening_cols": [
+    "whiten_cusum",
+    "whiten_tail_diff_2sigma",
+    "whiten_tail_diff_3sigma",
+    "whiten_roll_mean_32",
+    "whiten_roll_mean_128",
+    "whiten_roll_var_32",
+    "whiten_roll_var_128",
+    "scale_ratio",
+    "scale_log_diff"
+  ],
+  "xgb_params": {
+    "n_estimators": 200,
+    "max_depth": 5,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "tree_method": "hist"
+  },
+  "bocpd_params": {
+    "hazard_lambda": 1000,
+    "kappa0_cap": 100
+  },
+  "whitening_params": {
+    "max_ar_order": 8,
+    "ewma_halflife_frac": 0.1
+  },
+  "expanding_rescale_checkpoints": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    750
+  ],
+  "gru_artifact_dir": "artifacts/model_gru_v2",
+  "train_val_split": "GroupShuffleSplit(test_size=0.2, random_state=0)"
+}

@@ -1,0 +1,75 @@
+== A. reweighted generator WITHOUT hard-negative replay (3 seeds)
+params 158,018
+[pretrain] {"step": 250, "loss": 0.6769518256187439, "syn_auc": 0.5842679694935521, "auc_mean": 0.7963365447748194, "auc_ramp": 0.6960300720710123, "auc_scale": 0.5205033861919874, "auc_ar": 0.5165182487319324, "auc_ma": 0.49364819325587583, "auc_tail": 0.4954070178761426, "auc_skew": 0.545934796944419, "auc_sine": 0.6139208618633507, "auc_splice": 0.5928974056341989, "auc_near_limit": 0.529459942908188} (36s)
+[pretrain] {"step": 500, "loss": 0.6859379410743713, "syn_auc": 0.6165280302612975, "auc_mean": 0.815417599056667, "auc_ramp": 0.7062398987140379, "auc_scale": 0.6021243289903838, "auc_ar": 0.5880675317493612, "auc_ma": 0.5879097717708656, "auc_tail": 0.5287681115016739, "auc_skew": 0.558506336912939, "auc_sine": 0.6125809001862548, "auc_splice": 0.5984527967500128, "auc_near_limit": 0.5419446816596375} (72s)
+[pretrain] {"step": 750, "loss": 0.6743936538696289, "syn_auc": 0.6273619877982793, "auc_mean": 0.7865615243404038, "auc_ramp": 0.7121094986400903, "auc_scale": 0.6452488869985831, "auc_ar": 0.6621398402044163, "auc_ma": 0.6591735944951007, "auc_tail": 0.5556366391291996, "auc_skew": 0.5526507694307128, "auc_sine": 0.5563815674871699, "auc_splice": 0.5891050140965968, "auc_near_limit": 0.5433168289801009} (109s)
+[pretrain] {"step": 1000, "loss": 0.6564933061599731, "syn_auc": 0.6527574777450831, "auc_mean": 0.8092604751504108, "auc_ramp": 0.7179482870179743, "auc_scale": 0.7088478893869118, "auc_ar": 0.6929488768544296, "auc_ma": 0.6938031562635473, "auc_tail": 0.5729250806348287, "auc_skew": 0.5681705503222608, "auc_sine": 0.6086682120891342, "auc_splice": 0.599387482518, "auc_near_limit": 0.5589133335808623} (146s)
+[pretrain] {"step": 1250, "loss": 0.6526755690574646, "syn_auc": 0.6492849499790502, "auc_mean": 0.7862787924265366, "auc_ramp": 0.7032147648938822, "auc_scale": 0.7143241835263207, "auc_ar": 0.6724977117577514, "auc_ma": 0.6891770194889335, "auc_tail": 0.5968815628951664, "auc_skew": 0.5660550370395329, "auc_sine": 0.6162255959479559, "auc_splice": 0.5966749975950688, "auc_near_limit": 0.5545943183381783} (183s)
+[pretrain] {"step": 1500, "loss": 0.6632171869277954, "syn_auc": 0.648575849864893, "auc_mean": 0.799902182797572, "auc_ramp": 0.7060662336243624, "auc_scale": 0.6911166254350709, "auc_ar": 0.6639728175889554, "auc_ma": 0.6929493029059756, "auc_tail": 0.5765529515968203, "auc_skew": 0.5588480921872819, "auc_sine": 0.6220115504696566, "auc_splice": 0.606185575592538, "auc_near_limit": 0.5503036961160532} (218s)
+[pretrain] {"step": 1750, "loss": 0.6541264653205872, "syn_auc": 0.6536118080490911, "auc_mean": 0.8007155395355694, "auc_ramp": 0.7136234660750849, "auc_scale": 0.7109983918419324, "auc_ar": 0.6782147420006865, "auc_ma": 0.6764219113381666, "auc_tail": 0.5863990351673696, "auc_skew": 0.5638998127566174, "auc_sine": 0.6126197590748904, "auc_splice": 0.6145214371868964, "auc_near_limit": 0.5532674906466839} (253s)
+[pretrain] {"step": 2000, "loss": 0.6590731739997864, "syn_auc": 0.6578075058491519, "auc_mean": 0.8057859545217007, "auc_ramp": 0.7258962659204669, "auc_scale": 0.7183231869213211, "auc_ar": 0.6884379409633501, "auc_ma": 0.6886848263192813, "auc_tail": 0.5864227103329563, "auc_skew": 0.5766049260894052, "auc_sine": 0.6177276929879805, "auc_splice": 0.6069435914132856, "auc_near_limit": 0.5618738519937362} (288s)
+[pretrain] {"step": 2250, "loss": 0.6671826839447021, "syn_auc": 0.6570631116987091, "auc_mean": 0.8157847485561914, "auc_ramp": 0.7277841735082309, "auc_scale": 0.7132306863739433, "auc_ar": 0.6733617615651577, "auc_ma": 0.6931001942426573, "auc_tail": 0.5862904079370296, "auc_skew": 0.5675917324104336, "auc_sine": 0.6152769030805719, "auc_splice": 0.6103525814161715, "auc_near_limit": 0.5639765735739606} (324s)
+[pretrain] {"step": 2500, "loss": 0.6517882347106934, "syn_auc": 0.6529188048771589, "auc_mean": 0.7893017459700652, "auc_ramp": 0.7214495993098213, "auc_scale": 0.7263060936355697, "auc_ar": 0.6826148411578505, "auc_ma": 0.7028099320030945, "auc_tail": 0.6043239208302462, "auc_skew": 0.5625448252956664, "auc_sine": 0.5855632528909673, "auc_splice": 0.5995706272800598, "auc_near_limit": 0.5612459294236872} (359s)
+[pretrain] {"step": 2750, "loss": 0.6421380639076233, "syn_auc": 0.6555592995850804, "auc_mean": 0.79198970909432, "auc_ramp": 0.7222310922133615, "auc_scale": 0.7219849552911923, "auc_ar": 0.6725894798062622, "auc_ma": 0.6966629063587525, "auc_tail": 0.5972882186805413, "auc_skew": 0.5653270020360913, "auc_sine": 0.6028433986787978, "auc_splice": 0.6117821280311384, "auc_near_limit": 0.5538277067830926} (395s)
+[pretrain] {"step": 3000, "loss": 0.6503916382789612, "syn_auc": 0.658163784837062, "auc_mean": 0.8079995712122634, "auc_ramp": 0.7231260276351577, "auc_scale": 0.7071164140340105, "auc_ar": 0.6689604706151558, "auc_ma": 0.6795451224974193, "auc_tail": 0.5881830285271819, "auc_skew": 0.5739936269861516, "auc_sine": 0.6328545203607177, "auc_splice": 0.6188812999948201, "auc_near_limit": 0.5570235596548283} (431s)
+[pretrain] {"step": 3250, "loss": 0.6247497200965881, "syn_auc": 0.6616239119957514, "auc_mean": 0.8013908802208258, "auc_ramp": 0.7279970532955752, "auc_scale": 0.7311871931224188, "auc_ar": 0.6908382117386827, "auc_ma": 0.7088072638610459, "auc_tail": 0.6026847637775538, "auc_skew": 0.569971985694413, "auc_sine": 0.6040145251845798, "auc_splice": 0.6110208748029806, "auc_near_limit": 0.5669343618887037} (466s)
+[pretrain] {"step": 3500, "loss": 0.6493240594863892, "syn_auc": 0.6605394550362323, "auc_mean": 0.7951895375792253, "auc_ramp": 0.7250027310235876, "auc_scale": 0.7208310578358068, "auc_ar": 0.6760504462072384, "auc_ma": 0.7027033500271842, "auc_tail": 0.6035273211410873, "auc_skew": 0.5694509292374044, "auc_sine": 0.6176647147891571, "auc_splice": 0.6170549397287238, "auc_near_limit": 0.5597034239798715} (502s)
+[pretrain] {"step": 3750, "loss": 0.659170925617218, "syn_auc": 0.6614708121897016, "auc_mean": 0.7969113883342936, "auc_ramp": 0.7283163729765917, "auc_scale": 0.7262381432946856, "auc_ar": 0.6814552267266695, "auc_ma": 0.7020973895798754, "auc_tail": 0.6049032660587255, "auc_skew": 0.5708528478803953, "auc_sine": 0.6148548151522866, "auc_splice": 0.6151023205736316, "auc_near_limit": 0.5615571606105809} (537s)
+[pretrain] {"step": 4000, "loss": 0.6518550515174866, "syn_auc": 0.6617531644799866, "auc_mean": 0.7985273821168715, "auc_ramp": 0.7291412821525507, "auc_scale": 0.7255687066030115, "auc_ar": 0.6813443899927539, "auc_ma": 0.7018207554626257, "auc_tail": 0.6040008244528251, "auc_skew": 0.5712331107912838, "auc_sine": 0.6163408326521861, "auc_splice": 0.6154038619495482, "auc_near_limit": 0.5629260318132875, "zero_shot_holdout_tsauc": 0.6287554794449198} (580s)
+[ft_pre_rw_nohn] zero-shot holdout 0.6288 bce 0.6439 (logged, not selectable)
+[ft_pre_rw_nohn] epoch 0: loss 0.6583 holdout 0.6103 holdout_bce 0.6053 enc_drift 0.0417 (52s)
+[ft_pre_rw_nohn] epoch 1: loss 0.6338 holdout 0.6154 holdout_bce 0.5844 enc_drift 0.0848 (97s)
+[ft_pre_rw_nohn] epoch 2: loss 0.6261 holdout 0.6271 holdout_bce 0.6225 enc_drift 0.1243 (142s)
+[ft_pre_rw_nohn] epoch 3: loss 0.6148 holdout 0.6193 holdout_bce 0.5923 enc_drift 0.1538 (187s)
+[ft_pre_rw_nohn] epoch 4: loss 0.6035 holdout 0.6218 holdout_bce 0.5836 enc_drift 0.1670 (232s)
+[ft_pre_rw_nohn] epoch 5: loss 0.5971 holdout 0.6232 holdout_bce 0.5962 enc_drift 0.1688 (277s)
+[ft_pre_rw_nohn] best epoch 2 holdout 0.6271
+[ft_pre_rw_nohn] val TS-AUC standalone 0.6106 -> artifacts/stage8/ft_pre_rw_nohn.parquet
+[ft_pre_rw_nohn_seed1] zero-shot holdout 0.6288 bce 0.6439 (logged, not selectable)
+[ft_pre_rw_nohn_seed1] epoch 0: loss 0.6595 holdout 0.6009 holdout_bce 0.6128 enc_drift 0.0410 (52s)
+[ft_pre_rw_nohn_seed1] epoch 1: loss 0.6333 holdout 0.6143 holdout_bce 0.5975 enc_drift 0.0834 (98s)
+[ft_pre_rw_nohn_seed1] epoch 2: loss 0.6253 holdout 0.6235 holdout_bce 0.5813 enc_drift 0.1222 (142s)
+[ft_pre_rw_nohn_seed1] epoch 3: loss 0.6135 holdout 0.6226 holdout_bce 0.5769 enc_drift 0.1514 (187s)
+[ft_pre_rw_nohn_seed1] epoch 4: loss 0.6041 holdout 0.6243 holdout_bce 0.5855 enc_drift 0.1640 (232s)
+[ft_pre_rw_nohn_seed1] epoch 5: loss 0.5986 holdout 0.6217 holdout_bce 0.5971 enc_drift 0.1657 (277s)
+[ft_pre_rw_nohn_seed1] best epoch 4 holdout 0.6243
+[ft_pre_rw_nohn_seed1] val TS-AUC standalone 0.6011 -> artifacts/stage8/ft_pre_rw_nohn_seed1.parquet
+[ft_pre_rw_nohn_seed2] zero-shot holdout 0.6288 bce 0.6439 (logged, not selectable)
+[ft_pre_rw_nohn_seed2] epoch 0: loss 0.6589 holdout 0.6180 holdout_bce 0.6011 enc_drift 0.0414 (52s)
+[ft_pre_rw_nohn_seed2] epoch 1: loss 0.6329 holdout 0.6211 holdout_bce 0.5878 enc_drift 0.0850 (97s)
+[ft_pre_rw_nohn_seed2] epoch 2: loss 0.6262 holdout 0.6329 holdout_bce 0.6152 enc_drift 0.1239 (142s)
+[ft_pre_rw_nohn_seed2] epoch 3: loss 0.6159 holdout 0.6186 holdout_bce 0.5966 enc_drift 0.1526 (187s)
+[ft_pre_rw_nohn_seed2] epoch 4: loss 0.6062 holdout 0.6199 holdout_bce 0.5849 enc_drift 0.1656 (231s)
+[ft_pre_rw_nohn_seed2] epoch 5: loss 0.5982 holdout 0.6205 holdout_bce 0.5997 enc_drift 0.1675 (277s)
+[ft_pre_rw_nohn_seed2] best epoch 2 holdout 0.6329
+[ft_pre_rw_nohn_seed2] val TS-AUC standalone 0.6097 -> artifacts/stage8/ft_pre_rw_nohn_seed2.parquet
+== B. third seed for no_hardneg
+[ft_pre_no_hardneg_seed2] zero-shot holdout 0.6228 bce 0.6426 (logged, not selectable)
+[ft_pre_no_hardneg_seed2] epoch 0: loss 0.6599 holdout 0.6160 holdout_bce 0.5911 enc_drift 0.0375 (52s)
+[ft_pre_no_hardneg_seed2] epoch 1: loss 0.6330 holdout 0.6341 holdout_bce 0.5760 enc_drift 0.0820 (97s)
+[ft_pre_no_hardneg_seed2] epoch 2: loss 0.6261 holdout 0.6341 holdout_bce 0.6092 enc_drift 0.1193 (142s)
+[ft_pre_no_hardneg_seed2] epoch 3: loss 0.6155 holdout 0.6361 holdout_bce 0.5984 enc_drift 0.1460 (187s)
+[ft_pre_no_hardneg_seed2] epoch 4: loss 0.6062 holdout 0.6293 holdout_bce 0.5838 enc_drift 0.1570 (232s)
+[ft_pre_no_hardneg_seed2] epoch 5: loss 0.5989 holdout 0.6304 holdout_bce 0.5929 enc_drift 0.1587 (276s)
+[ft_pre_no_hardneg_seed2] best epoch 3 holdout 0.6361
+[ft_pre_no_hardneg_seed2] val TS-AUC standalone 0.6227 -> artifacts/stage8/ft_pre_no_hardneg_seed2.parquet
+== C. time-stratified rank loss on the no_hardneg base
+[ft_pre_no_hardneg_rank0.05] zero-shot holdout 0.6228 bce 0.6426 (logged, not selectable)
+[ft_pre_no_hardneg_rank0.05] epoch 0: loss 0.6916 holdout 0.6128 holdout_bce 0.5849 enc_drift 0.0396 (91s)
+[ft_pre_no_hardneg_rank0.05] epoch 1: loss 0.6648 holdout 0.6362 holdout_bce 0.6017 enc_drift 0.0870 (173s)
+[ft_pre_no_hardneg_rank0.05] epoch 2: loss 0.6550 holdout 0.6315 holdout_bce 0.6012 enc_drift 0.1265 (256s)
+[ft_pre_no_hardneg_rank0.05] epoch 3: loss 0.6414 holdout 0.6293 holdout_bce 0.5808 enc_drift 0.1538 (338s)
+[ft_pre_no_hardneg_rank0.05] epoch 4: loss 0.6309 holdout 0.6247 holdout_bce 0.5990 enc_drift 0.1660 (420s)
+[ft_pre_no_hardneg_rank0.05] epoch 5: loss 0.6228 holdout 0.6291 holdout_bce 0.5905 enc_drift 0.1678 (503s)
+[ft_pre_no_hardneg_rank0.05] best epoch 1 holdout 0.6362
+[ft_pre_no_hardneg_rank0.05] val TS-AUC standalone 0.6110 -> artifacts/stage8/ft_pre_no_hardneg_rank0.05.parquet
+[ft_pre_no_hardneg_rank0.05_seed1] zero-shot holdout 0.6228 bce 0.6426 (logged, not selectable)
+[ft_pre_no_hardneg_rank0.05_seed1] epoch 0: loss 0.6930 holdout 0.6113 holdout_bce 0.5777 enc_drift 0.0383 (89s)
+[ft_pre_no_hardneg_rank0.05_seed1] epoch 1: loss 0.6653 holdout 0.6332 holdout_bce 0.5812 enc_drift 0.0873 (172s)
+[ft_pre_no_hardneg_rank0.05_seed1] epoch 2: loss 0.6547 holdout 0.6273 holdout_bce 0.6153 enc_drift 0.1276 (255s)
+[ft_pre_no_hardneg_rank0.05_seed1] epoch 3: loss 0.6422 holdout 0.6179 holdout_bce 0.6010 enc_drift 0.1562 (336s)
+[ft_pre_no_hardneg_rank0.05_seed1] epoch 4: loss 0.6284 holdout 0.6165 holdout_bce 0.5717 enc_drift 0.1689 (418s)
+[ft_pre_no_hardneg_rank0.05_seed1] epoch 5: loss 0.6209 holdout 0.6251 holdout_bce 0.5941 enc_drift 0.1707 (500s)
+[ft_pre_no_hardneg_rank0.05_seed1] best epoch 1 holdout 0.6332
+[ft_pre_no_hardneg_rank0.05_seed1] val TS-AUC standalone 0.6139 -> artifacts/stage8/ft_pre_no_hardneg_rank0.05_seed1.parquet
+[ft_pre_no_hardneg_rank0.1] zero-shot holdout 0.6228 bce 0.6426 (logged, not selectable)

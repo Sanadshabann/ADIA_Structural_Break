@@ -1,0 +1,6 @@
+[13s] specialist: 149 short-window cols, train (4019038, 149)
+[122s] specialist standalone 0.5895; base 0.6310
+  a=0.05 TS-AUC 0.6312 (+0.0001)  net +0.00015 eff 0.511  early-age eff [np.float64(0.532), np.float64(0.527), np.float64(0.535), np.float64(0.517)]
+  a=0.10 TS-AUC 0.6312 (+0.0002)  net +0.00024 eff 0.508  early-age eff [np.float64(0.532), np.float64(0.523), np.float64(0.534), np.float64(0.516)]
+  a=0.20 TS-AUC 0.6313 (+0.0003)  net +0.00027 eff 0.504  early-age eff [np.float64(0.531), np.float64(0.521), np.float64(0.531), np.float64(0.517)]
+  a=0.30 TS-AUC 0.6310 (-0.0000)  net -0.00004 eff 0.500  early-age eff [np.float64(0.528), np.float64(0.518), np.float64(0.529), np.float64(0.517)]

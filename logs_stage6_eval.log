@@ -1,0 +1,63 @@
+Stage-1 high-detect/baseline-fail series in val: 53
+resuming: already have ['base', 'spec', 'ssa']
+=== ord (+60 cols) ===
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:21:23] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:21:23] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+  ord        seed=0 TS-AUC=0.6175  (47s)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:22:00] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:22:00] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+  ord        seed=1 TS-AUC=0.6193  (87s)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:22:40] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:22:40] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+  ord        seed=2 TS-AUC=0.6172  (128s)
+  -> mean delta -0.0022  per-seed ['-0.0036', '-0.0014', '-0.0015']  gain_share=0.112  med max|rho|=0.05  hf_err 0.624->0.607
+=== cplx (+30 cols) ===
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:23:32] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:23:32] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+  cplx       seed=0 TS-AUC=0.6228  (187s)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:24:20] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:24:20] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+  cplx       seed=1 TS-AUC=0.6218  (214s)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:24:46] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:24:46] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+  cplx       seed=2 TS-AUC=0.6227  (242s)
+  -> mean delta +0.0022  per-seed ['+0.0017', '+0.0010', '+0.0040']  gain_share=0.050  med max|rho|=0.40  hf_err 0.624->0.615
+=== rocket (+60 cols) ===
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:25:26] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:25:26] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+  rocket     seed=0 TS-AUC=0.6239  (296s)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:26:10] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:26:10] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+  rocket     seed=1 TS-AUC=0.6233  (341s)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:26:55] WARNING: /__w/xgboost/xgboost/src/context.cc:55: No visible GPU is found, setting device to CPU.
+  bst.update(dtrain, iteration=i, fobj=obj)
+/home/sanadshaban/local_dev/ADIA_Structural_Break/.venv/lib/python3.12/site-packages/xgboost/training.py:200: UserWarning: [15:26:55] WARNING: /__w/xgboost/xgboost/src/context.cc:218: Device is changed from GPU to CPU as we couldn't find any available GPU on the system.
+  bst.update(dtrain, iteration=i, fobj=obj)
+  rocket     seed=2 TS-AUC=0.6236  (381s)
+  -> mean delta +0.0034  per-seed ['+0.0028', '+0.0025', '+0.0049']  gain_share=0.146  med max|rho|=0.22  hf_err 0.624->0.602
+
+=== age-bin mean ranking error (seed-avg preds) ===
+                       base    spec     ssa     ord    cplx  rocket
+neg_no_break_series  0.3784  0.3775  0.3755  0.3791  0.3766  0.3739
+neg_pre_break        0.4201  0.4148  0.4120  0.4199  0.4148  0.4141
+pos_age_0-15         0.4679  0.4726  0.4704  0.4694  0.4702  0.4680
+pos_age_16-63        0.4273  0.4328  0.4314  0.4281  0.4302  0.4261
+pos_age_64-255       0.3656  0.3623  0.3625  0.3663  0.3651  0.3594
+pos_age_256+         0.3153  0.3087  0.3004  0.3198  0.3097  0.3070
+saved -> artifacts/stage6_orthogonal_val_preds.parquet, results/stage6_orthogonal.json

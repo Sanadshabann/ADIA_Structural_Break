@@ -1,0 +1,2 @@
+[   12s] lean X built and matches the join loader: train (4019038, 177), val (1017479, 177)
+[  153s] et val max|diff| vs saved Stage-6 preds 4.44e-16

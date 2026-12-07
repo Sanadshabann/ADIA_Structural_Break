@@ -1,0 +1,15 @@
+{
+  "xgb": 0.2,
+  "cat": 0.4,
+  "et": 0.4,
+  "s1": 0.95,
+  "s2": 0.05,
+  "ens": 0.75,
+  "s8": 0.25,
+  "stage8_models": [
+    "ft_pre_no_hardneg.pt",
+    "ft_pre_no_hardneg_seed1.pt",
+    "ft_pre_no_hardneg_seed2.pt"
+  ],
+  "validation": "canonical 2000-series val split: 0.6435 TS-AUC (docs/reference_likelihood_encoder.md)"
+}

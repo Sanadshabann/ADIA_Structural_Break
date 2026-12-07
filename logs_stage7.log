@@ -1,0 +1,15 @@
+prep: 10000 series, max len 5962
+fit 7200 series, early-stop holdout 800, canonical val 2000
+params: 591,681
+epoch 0: loss 0.4432  holdout TS-AUC 0.5253  (83s)
+=== restart 16:49:22 ===
+fit 7200 series, early-stop holdout 800, canonical val 2000
+params: 591,681
+epoch 0: loss 0.4432  holdout TS-AUC 0.5253  (79s)
+=== sequential restart 17:04:02
+fit 7200 series, early-stop holdout 800, canonical val 2000
+params: 591,681
+epoch 0: loss 0.4432  holdout TS-AUC 0.5253  (58s)
+epoch 1: loss 0.2270  holdout TS-AUC 0.5195  (117s)
+epoch 2: loss 0.1808  holdout TS-AUC 0.5104  (176s)
+epoch 3: loss 0.1428  holdout TS-AUC 0.5579  (236s)

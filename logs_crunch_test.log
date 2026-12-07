@@ -1,0 +1,35 @@
+14:16:02 
+14:16:06 started
+14:16:06 running local test
+14:16:06 internet access isn't restricted, no check will be done
+14:16:06 
+14:16:08 executing - command=get_parallelism
+14:16:08 using a parallelism of 4
+project: found /home/sanadshaban/local_dev/ADIA_Structural_Break/submission
+data/X_train.parquet: download from https:crunchdao--competition--production.s3-accelerate.amazonaws.com/data-releases/234/X_train.parquet (218514418 bytes)
+data/X_train.parquet: already exists, file length match
+data/X_test.reduced.parquet: download from https:crunchdao--competition--production.s3-accelerate.amazonaws.com/data-releases/234/X_test.reduced.parquet (2587435 bytes)
+data/X_test.reduced.parquet: already exists, file length match
+data/y_train.parquet: download from https:crunchdao--competition--production.s3-accelerate.amazonaws.com/data-releases/234/y_train.parquet (8356193 bytes)
+data/y_train.parquet: already exists, file length match
+data/y_test.reduced.parquet: download from https:crunchdao--competition--production.s3-accelerate.amazonaws.com/data-releases/234/y_test.reduced.parquet (106299 bytes)
+data/y_test.reduced.parquet: already exists, file length match
+data/y_test_index.reduced.parquet: download from https:crunchdao--competition--production.s3-accelerate.amazonaws.com/data-releases/234/y_test_index.reduced.parquet (3674 bytes)
+data/y_test_index.reduced.parquet: already exists, file length match
+data/y_train_index.parquet: download from https:crunchdao--competition--production.s3-accelerate.amazonaws.com/data-releases/234/y_train_index.parquet (100183 bytes)
+data/y_train_index.parquet: already exists, file length match
+14:16:08 executing - command=infer
+14:16:08 executing - command=infer
+14:16:08 executing - command=infer
+14:16:08 executing - command=infer
+14:18:03 checking determinism by executing the inference again with 10% of the data (tolerance: 1e-08)
+14:18:03 executing - command=infer
+14:18:03 executing - command=infer
+14:18:03 executing - command=infer
+14:18:03 executing - command=infer
+14:18:13 save prediction - path=prediction
+14:18:13 determinism check: passed
+14:18:13 ended
+14:18:13 
+14:18:13 duration - time=00:02:07
+14:18:13 memory - before="570.09 MB" after="637.53 MB" consumed="67.43 MB"
